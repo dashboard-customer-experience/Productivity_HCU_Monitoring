@@ -22,195 +22,198 @@ ch,19,Request On Hold (Konfirmasi Redelivery)
 ch,20,Request Pengembalian Galon/Gas
 ch,21,Selesaikan Pengembalian Galon / Gas
 ch,22,Selesaikan Pesanan
-ch,23,Waiting Confirmation
+ch,23,UNTAG_POOL
+ch,24,Waiting Confirmation
 tp,0,(Tanpa Topic)
 tp,1,1|Canceled by Sender
-tp,2,2025_beda_gramasi_ml_varian
-tp,3,2025_beda_kemasan
-tp,4,2|Canceled by Driver: fake sender/order
-tp,5,5|Canceled by Grab Operator
-tp,6,9|Package returned
-tp,7,APPROVED
-tp,8,Cancel by GrabMart CS
-tp,9,Cancel karena produk OOS
-tp,10,Cancel semua pesanan karena Customer tidak memiliki Galon/Gas pengganti
-tp,11,Chat Customer
-tp,12,Customer Menunggu Terlalu Lama
-tp,13,Customer berubah pikiran
-tp,14,Customer ingin cancel order karena harga ditoko lain lebih murah
-tp,15,Customer ingin mengubah pesanan karena berubah pikiran
-tp,16,Customer menunggu terlalu lama
-tp,17,Customer salah pilih SKU
-tp,18,Customer sudah tidak dilokasi
-tp,19,Customer sulit / tidak bisa di hubungi
-tp,20,Customer tidak memiliki Galon  atau Tabung Gas Pengganti
-tp,21,Customer tidak memiliki Galon atau Tabung Gas Pengganti
-tp,22,Customer tidak memiliki galon/gas kosong
-tp,23,Customer tidak memiliki gas/galon pengganti
-tp,24,Customer tidak merasa order (tidak merasa pesan)
-tp,25,Customer tidak merasa pesan
-tp,26,Customer tinggal di apartement/gedung dan driver tidak dizinkan masuk ke gedung
-tp,27,Device / Handphone Driver Error
-tp,28,"Dibatalkan Karena Alamat Customer Tidak Sesuai, Titik Tidak Ditemukan Dalam Maps/Peta"
-tp,29,Dibatalkan pelanggan karena keterlambatan
-tp,30,Dicancel driver karena order sudah kembali di hub
-tp,31,Driver Sudah Tiba / Customer Sulit Dihubungi
-tp,32,Driver ajukan pembatalan karena sudah tlp/chat/ menunggu customer selama 5 menit
-tp,33,Driver astro sudah dialokasikan ke order lain
-tp,34,Driver lupa scan/paket sudah dibawa oleh customer
-tp,35,Driver minta order dibatalkan
-tp,36,Driver selesaikan pesanan diluar radius customer
-tp,37,Driver sudah tiba / Customer sulit dihubungi
-tp,38,Driver tidak bisa dihubungi
-tp,39,Force Majure (Dibatalkan karena banjir atau kondisi darurat)
-tp,40,Force Majure (Driver Insident)
-tp,41,Foto Halaman Buram
-tp,42,Foto Salah
-tp,43,Foto salah
-tp,44,Full Return
-tp,45,IN_REVIEW
-tp,46,Jarak terlalu jauh
-tp,47,Kamera Driver Error
-tp,48,Kamera driver rusak
-tp,49,KembanganCS
-tp,50,Kendala Aplikasi (Apps / Maps Error) / Tidak Bisa Scan
-tp,51,Kendala Aplikasi (Apps / Maps Error) / Tidak Bisa Scan)
-tp,52,Kendala Aplikasi (Apps / Maps Error) / Tidak bisa scan
-tp,53,Kendala Aplikasi - Error saat swipe completed
-tp,54,Kendala Aplikasi - Orderan Grab Mart tidak bisa diselesaikan
-tp,55,Kendala Aplikasi - Tidak Bisa Buka Kamera
-tp,56,Kendala Aplikasi - Tidak bisa buka halaman order detail
-tp,57,Kendala Aplikasi - Tidak bisa buka kamera
-tp,58,"Kendala Signal (Titik Dalam Basement / Gedung / Apartemen, Tidak Ada Signal)"
-tp,59,"Kendala Signal (Titik dalam Basement / Gedung / Apartemen, Tidak ada Signal)"
-tp,60,"Kendala Signal (Titik dalam Basement / Gedung / Apartment, Tidak ada Signal)"
-tp,61,Kendala Sistem - Sistem Error
-tp,62,Kendala signal
-tp,63,Kesalahan Create Order Kitchen
-tp,64,Lainnya
-tp,65,Lokasi Tidak Sesuai
-tp,66,Lokasi Tidak sesuai
-tp,67,Order dalam Proses In Transit ( Pooling)
-tp,68,Orderan Grabmart OOS
-tp,69,Orderan Grabmart Tidak Masuk Sistem Astro
-tp,70,Orderan Grabmart tidak masuk sistem Astro
-tp,71,Partial Return
-tp,72,Pengantaran hanya dapat diantarkan sampai lobby gedung
-tp,73,Penutupan Jalan / Akses Cluster Di Portal (Dititipkan Security)
-tp,74,Penutupan Jalan / Akses cluster di portal (dititipkan security)
-tp,75,Pesanan dialokasikan ke driver Astro
-tp,76,Pesanan dikirimkan dengan mitra pengiriman Astro (Lalamove)
-tp,77,Pesanan diselesaikan dan akan dilakukan pengantaran ulang (Super)
-tp,78,Proses Scan bermasalah
-tp,79,Qty pesanan melebihi kapasitas driver motor
-tp,80,REJECTED
-tp,81,Salah Alamat Driver - Titik ditempatkan user di app jauh dari titik pengantaran yang diminta
-tp,82,Salah alamat - Customer lupa mengganti alamat (Bukan ke posisi saat ini)
-tp,83,Salah alamat - Customer lupa mengganti alamat (Ingin ke posisi saat ini)
-tp,84,Salah alamat - Customer tidak bisa menemukan alamatnya secara tepat di peta
-tp,85,Salah alamat - Lainnya
-tp,86,Salah alamat driver - Alamat customer tidak jelas (tidak ada detail alamat/ instruksi driver)
-tp,87,Salah cocol
-tp,88,Saya sudah menunggu teralu lama
-tp,89,Sistem Error
-tp,90,"Status Intransit, driver mengantarkan tidak sesuai pooling"
-tp,91,"Status Intransit, driver salah pilih pengantaran"
-tp,92,"Status Intransit, driver tidak bisa scan orderan"
-tp,93,TITIK TIDAK SESUAI
-tp,94,Tidak ada driver tersedia di hub
-tp,95,Tidak bisa cetak QR
-tp,96,Titik Lokasi Tidak Sesuai / Titik Berbeda
-tp,97,Titik lokasi tidak sesuai
-tp,98,Titik lokasi tidak sesuai / titik berbeda
-tp,99,Titik lokasi tidak sesuai / titik berbeda -> digunakan jika titik lokasi berbeda dari titik invoice (under 1KM)
-tp,100,Titik lokasi tidak sesuai / titik berbedaa
-tp,101,Titik lokasi tidak sesuai / titik berbedaz
-tp,102,Titik lokasi tidak sesuai/titik berbeda
-tp,103,Titik tidak sesuai
-tp,104,Tititk tidak sesuai
-tp,105,Ubah Detail Pesanan
-tp,106,Ubah Metode Pembayaran
-tp,107,aps error
-tp,108,arrived_customer_sulit_di_hubungi_2026
-tp,109,arrived_customer_sulit_dihubungi_
-tp,110,arrived_customer_sulit_dihubungi_1
-tp,111,astrocare@astronauts.id
-tp,112,cancel_customer_sulit_dihubungi_
-tp,113,cancel_customer_sulit_dihubungi_1
-tp,114,cancel_force_majeure_1
-tp,115,cancel_force_majure_
-tp,116,cancel_order_tidak_ada_reffil_pengganti_
-tp,117,cancel_order_tidak_ada_reffil_pengganti_1
-tp,118,canceled by 3pl
-tp,119,case_attitude_
-tp,120,case_attitude_1
-tp,121,coca_colaa_
-tp,122,compliment_hc_
-tp,123,confirmation_
-tp,124,confirmation_1
-tp,125,db_healthy_
-tp,126,detail_alamat_unit_tower_nomor_
-tp,127,detail_alamat_unit_tower_nomor_1
-tp,128,edukasi_lobby_jauh_
-tp,129,edukasi_lobby_jauh_1
-tp,130,esla_1_
-tp,131,esla_2026
-tp,132,fyi_
-tp,133,fyi_1
-tp,134,general_
-tp,135,general_1
-tp,136,kendala aplikasi (apps/mapps error) tidak bisa scan
-tp,137,kendala signal
-tp,138,konfirmasi_keterlambatan_supermarket_
-tp,139,konfirmasi_sudah_terima_
-tp,140,konfirmasi_sudah_terima_2026
-tp,141,lalamove_delivery_
-tp,142,lalamove_delivery_1
-tp,143,out_of_stock_
-tp,144,out_of_stock_1
-tp,145,out_of_stock_2
-tp,146,pengantaran_lantai_2_
-tp,147,pengantaran_lantai_2_2026
-tp,148,pengembalian_sebagian_tidak_ada_reffil_
-tp,149,pengembalian_sebagian_tidak_ada_reffil_1
-tp,150,penutupan Jalan / Akses cluster di portal (dititipkan security)
-tp,151,penutupan jalan
-tp,152,probing_issue_
-tp,153,probing_issue_1
-tp,154,probing_issuee_
-tp,155,produk_tertinggal_di_hub_1
-tp,156,produk_tertinggal_dihub_
-tp,157,recovery_delivery_
-tp,158,revisi_disburse_
-tp,159,revisi_disburse_1
-tp,160,salah titik
-tp,161,salah_alamat_lebih_1km
-tp,162,salah_alamat_lebih_1km_
-tp,163,sepak_bola_
-tp,164,terlambat_ditutup_portal_insiden_macet_
-tp,165,terlambat_ditutup_portal_insiden_macet_1
-tp,166,tidak bisa scan
-tp,167,tidak sesuai titik
-tp,168,titik lokasi berbeda
-tp,169,titik lokasi tidak sesuai/
-tp,170,titik lokasi tidak sesuai/ titik berbeda
-tp,171,titik lokasi tidak sesuai/titik berbeda
-tp,172,titik tidak sesuai
-tp,173,tititk tidak sesuai lokasi
-tp,174,updated by system
-tp,175,updated manual by user
-tp,176,⁠Aplikasi / Handphone Error / Blank / Mati
-tp,177,⁠Aplikasi / Handphone error / blank / Mati
-tp,178,⁠Barcode Rusak (Basah / Robek / Kehujanan)
-tp,179,⁠Barcode hilang / terbang diperjalanan
-tp,180,⁠Barcode rusak (Lecek / Kelipat / Buram)
-tp,181,⁠Customer menunggu terlalu lama
-tp,182,⁠Customer salah alamat
-tp,183,⁠Customer sulit / tidak bisa di hubungi
-tp,184,⁠Customer tidak memiliki gas/galon pengganti
-tp,185,⁠Driver lupa scan/paket sudah dibawa oleh customer
-tp,186,⁠Kamera driver tidak bisa scan barcode
-tp,187,⁠Titik lokasi tidak sesuai -> lebih dari 200meter
+tp,2,2 : Ingin mengganti pooling dengan order yang lebih dekat
+tp,3,2025_beda_gramasi_ml_varian
+tp,4,2025_beda_kemasan
+tp,5,2|Canceled by Driver: fake sender/order
+tp,6,5|Canceled by Grab Operator
+tp,7,9|Package returned
+tp,8,APPROVED
+tp,9,Cancel by GrabMart CS
+tp,10,Cancel karena produk OOS
+tp,11,Cancel semua pesanan karena Customer tidak memiliki Galon/Gas pengganti
+tp,12,Chat Customer
+tp,13,Customer Menunggu Terlalu Lama
+tp,14,Customer berubah pikiran
+tp,15,Customer ingin cancel order karena harga ditoko lain lebih murah
+tp,16,Customer ingin mengubah pesanan karena berubah pikiran
+tp,17,Customer menunggu terlalu lama
+tp,18,Customer salah pilih SKU
+tp,19,Customer sudah tidak dilokasi
+tp,20,Customer sulit / tidak bisa di hubungi
+tp,21,Customer tidak memiliki Galon  atau Tabung Gas Pengganti
+tp,22,Customer tidak memiliki Galon atau Tabung Gas Pengganti
+tp,23,Customer tidak memiliki galon/gas kosong
+tp,24,Customer tidak memiliki gas/galon pengganti
+tp,25,Customer tidak merasa order (tidak merasa pesan)
+tp,26,Customer tidak merasa pesan
+tp,27,Customer tinggal di apartement/gedung dan driver tidak dizinkan masuk ke gedung
+tp,28,Device / Handphone Driver Error
+tp,29,"Dibatalkan Karena Alamat Customer Tidak Sesuai, Titik Tidak Ditemukan Dalam Maps/Peta"
+tp,30,Dibatalkan pelanggan karena keterlambatan
+tp,31,Dicancel driver karena order sudah kembali di hub
+tp,32,Driver Sudah Tiba / Customer Sulit Dihubungi
+tp,33,Driver ajukan pembatalan karena sudah tlp/chat/ menunggu customer selama 5 menit
+tp,34,Driver astro sudah dialokasikan ke order lain
+tp,35,Driver lupa scan/paket sudah dibawa oleh customer
+tp,36,Driver minta order dibatalkan
+tp,37,Driver selesaikan pesanan diluar radius customer
+tp,38,Driver sudah tiba / Customer sulit dihubungi
+tp,39,Driver tidak bisa dihubungi
+tp,40,Force Majure (Dibatalkan karena banjir atau kondisi darurat)
+tp,41,Force Majure (Driver Insident)
+tp,42,Foto Halaman Buram
+tp,43,Foto Salah
+tp,44,Foto salah
+tp,45,Full Return
+tp,46,IN_REVIEW
+tp,47,Jarak terlalu jauh
+tp,48,Kamera Driver Error
+tp,49,Kamera driver rusak
+tp,50,KembanganCS
+tp,51,Kendala Aplikasi (Apps / Maps Error) / Tidak Bisa Scan
+tp,52,Kendala Aplikasi (Apps / Maps Error) / Tidak Bisa Scan)
+tp,53,Kendala Aplikasi (Apps / Maps Error) / Tidak bisa scan
+tp,54,Kendala Aplikasi - Error saat swipe completed
+tp,55,Kendala Aplikasi - Orderan Grab Mart tidak bisa diselesaikan
+tp,56,Kendala Aplikasi - Tidak Bisa Buka Kamera
+tp,57,Kendala Aplikasi - Tidak bisa buka halaman order detail
+tp,58,Kendala Aplikasi - Tidak bisa buka kamera
+tp,59,"Kendala Signal (Titik Dalam Basement / Gedung / Apartemen, Tidak Ada Signal)"
+tp,60,"Kendala Signal (Titik dalam Basement / Gedung / Apartemen, Tidak ada Signal)"
+tp,61,"Kendala Signal (Titik dalam Basement / Gedung / Apartment, Tidak ada Signal)"
+tp,62,Kendala Sistem - Sistem Error
+tp,63,Kendala signal
+tp,64,Kesalahan Create Order Kitchen
+tp,65,Lainnya
+tp,66,Lokasi Tidak Sesuai
+tp,67,Lokasi Tidak sesuai
+tp,68,Order dalam Proses In Transit ( Pooling)
+tp,69,Orderan Grabmart OOS
+tp,70,Orderan Grabmart Tidak Masuk Sistem Astro
+tp,71,Orderan Grabmart tidak masuk sistem Astro
+tp,72,Partial Return
+tp,73,Pengantaran hanya dapat diantarkan sampai lobby gedung
+tp,74,Penutupan Jalan / Akses Cluster Di Portal (Dititipkan Security)
+tp,75,Penutupan Jalan / Akses cluster di portal (dititipkan security)
+tp,76,Pesanan dialokasikan ke driver Astro
+tp,77,Pesanan dikirimkan dengan mitra pengiriman Astro (Lalamove)
+tp,78,Pesanan diselesaikan dan akan dilakukan pengantaran ulang (Super)
+tp,79,Proses Scan bermasalah
+tp,80,Qty pesanan melebihi kapasitas driver motor
+tp,81,REJECTED
+tp,82,Salah Alamat Driver - Titik ditempatkan user di app jauh dari titik pengantaran yang diminta
+tp,83,Salah alamat - Customer lupa mengganti alamat (Bukan ke posisi saat ini)
+tp,84,Salah alamat - Customer lupa mengganti alamat (Ingin ke posisi saat ini)
+tp,85,Salah alamat - Customer tidak bisa menemukan alamatnya secara tepat di peta
+tp,86,Salah alamat - Lainnya
+tp,87,Salah alamat driver - Alamat customer tidak jelas (tidak ada detail alamat/ instruksi driver)
+tp,88,Salah cocol
+tp,89,Saya sudah menunggu teralu lama
+tp,90,Sistem Error
+tp,91,"Status Intransit, driver mengantarkan tidak sesuai pooling"
+tp,92,"Status Intransit, driver salah pilih pengantaran"
+tp,93,"Status Intransit, driver tidak bisa scan orderan"
+tp,94,TITIK TIDAK SESUAI
+tp,95,Tidak ada driver tersedia di hub
+tp,96,Tidak bisa cetak QR
+tp,97,Titik Lokasi Tidak Sesuai / Titik Berbeda
+tp,98,Titik lokasi tidak sesuai
+tp,99,Titik lokasi tidak sesuai / titik berbeda
+tp,100,Titik lokasi tidak sesuai / titik berbeda -> digunakan jika titik lokasi berbeda dari titik invoice (under 1KM)
+tp,101,Titik lokasi tidak sesuai / titik berbedaa
+tp,102,Titik lokasi tidak sesuai / titik berbedaz
+tp,103,Titik lokasi tidak sesuai/titik berbeda
+tp,104,Titik tidak sesuai
+tp,105,Tititk tidak sesuai
+tp,106,Ubah Detail Pesanan
+tp,107,Ubah Metode Pembayaran
+tp,108,aps error
+tp,109,arrived_customer_sulit_di_hubungi_2026
+tp,110,arrived_customer_sulit_dihubungi_
+tp,111,arrived_customer_sulit_dihubungi_1
+tp,112,astrocare@astronauts.id
+tp,113,cancel_customer_sulit_dihubungi_
+tp,114,cancel_customer_sulit_dihubungi_1
+tp,115,cancel_force_majeure_1
+tp,116,cancel_force_majure_
+tp,117,cancel_order_tidak_ada_reffil_pengganti_
+tp,118,cancel_order_tidak_ada_reffil_pengganti_1
+tp,119,canceled by 3pl
+tp,120,case_attitude_
+tp,121,case_attitude_1
+tp,122,coca_colaa_
+tp,123,compliment_hc_
+tp,124,confirmation_
+tp,125,confirmation_1
+tp,126,confirmation_11
+tp,127,db_healthy_
+tp,128,detail_alamat_unit_tower_nomor_
+tp,129,detail_alamat_unit_tower_nomor_1
+tp,130,edukasi_lobby_jauh_
+tp,131,edukasi_lobby_jauh_1
+tp,132,esla_1_
+tp,133,esla_2026
+tp,134,fyi_
+tp,135,fyi_1
+tp,136,general_
+tp,137,general_1
+tp,138,kendala aplikasi (apps/mapps error) tidak bisa scan
+tp,139,kendala signal
+tp,140,konfirmasi_keterlambatan_supermarket_
+tp,141,konfirmasi_sudah_terima_
+tp,142,konfirmasi_sudah_terima_2026
+tp,143,lalamove_delivery_
+tp,144,lalamove_delivery_1
+tp,145,out_of_stock_
+tp,146,out_of_stock_1
+tp,147,out_of_stock_2
+tp,148,pengantaran_lantai_2_
+tp,149,pengantaran_lantai_2_2026
+tp,150,pengembalian_sebagian_tidak_ada_reffil_
+tp,151,pengembalian_sebagian_tidak_ada_reffil_1
+tp,152,penutupan Jalan / Akses cluster di portal (dititipkan security)
+tp,153,penutupan jalan
+tp,154,probing_issue_
+tp,155,probing_issue_1
+tp,156,probing_issuee_
+tp,157,produk_tertinggal_di_hub_1
+tp,158,produk_tertinggal_dihub_
+tp,159,recovery_delivery_
+tp,160,revisi_disburse_
+tp,161,revisi_disburse_1
+tp,162,salah titik
+tp,163,salah_alamat_lebih_1km
+tp,164,salah_alamat_lebih_1km_
+tp,165,sepak_bola_
+tp,166,terlambat_ditutup_portal_insiden_macet_
+tp,167,terlambat_ditutup_portal_insiden_macet_1
+tp,168,tidak bisa scan
+tp,169,tidak sesuai titik
+tp,170,titik lokasi berbeda
+tp,171,titik lokasi tidak sesuai/
+tp,172,titik lokasi tidak sesuai/ titik berbeda
+tp,173,titik lokasi tidak sesuai/titik berbeda
+tp,174,titik tidak sesuai
+tp,175,tititk tidak sesuai lokasi
+tp,176,updated by system
+tp,177,updated manual by user
+tp,178,⁠Aplikasi / Handphone Error / Blank / Mati
+tp,179,⁠Aplikasi / Handphone error / blank / Mati
+tp,180,⁠Barcode Rusak (Basah / Robek / Kehujanan)
+tp,181,⁠Barcode hilang / terbang diperjalanan
+tp,182,⁠Barcode rusak (Lecek / Kelipat / Buram)
+tp,183,⁠Customer menunggu terlalu lama
+tp,184,⁠Customer salah alamat
+tp,185,⁠Customer sulit / tidak bisa di hubungi
+tp,186,⁠Customer tidak memiliki gas/galon pengganti
+tp,187,⁠Driver lupa scan/paket sudah dibawa oleh customer
+tp,188,⁠Kamera driver tidak bisa scan barcode
+tp,189,⁠Titik lokasi tidak sesuai -> lebih dari 200meter
 ag,0,(Tanpa Agent)
 ag,1,Abdul Munzir Ulwan
 ag,2,Adi Saputra
@@ -264,131 +267,137 @@ ag,49,Dimas Prasetyo
 ag,50,Dimas Prasetyo Wibisono
 ag,51,Dinassa Ovi Lestari
 ag,52,Dinda Azzahra
-ag,53,Ditya Dara Agustin
-ag,54,Elena Rahmawati
-ag,55,Endang Ana Winarsih
-ag,56,Erika Fakhira Rismansyah
-ag,57,Eva Lestari Dolok Saribu
-ag,58,Fachri Fazrinsyah
-ag,59,Fadhilah Akbar
-ag,60,Fadhillah Diah Hidayah
-ag,61,Faisal Akbar
-ag,62,Faqih Ilhamsyah
-ag,63,Fauzan Athalah
-ag,64,Febrian Abraham Kaluku
-ag,65,Fikri Zailani
-ag,66,Fillah Laili Rahmah
-ag,67,Fiska Dwi Ayu Larasati
-ag,68,Fitri Novitasari
-ag,69,Garda Jayeng Brana
-ag,70,Ghiska Maharani
-ag,71,Hady Hermanto
-ag,72,Hafidh Maulana Gustiansyach
-ag,73,Hani Auliya Rahmah
-ag,74,Harry Setiadi
-ag,75,Haryo Gandrung Marhendra
-ag,76,Heksa Tri Leksono
-ag,77,Hendry Apriyansyah
-ag,78,Herbert Perangin Angin
-ag,79,Ibadurrahman Robbani
-ag,80,Ica Pratiwi Amran
-ag,81,Ikhwan Mulyadi
-ag,82,Ilham Mahdani
-ag,83,Indah Dwi Inayah
-ag,84,Ira Prabandari
-ag,85,Irdy Aridh Azzahri
-ag,86,Islahuddin Akbar
-ag,87,Jazka
-ag,88,Junia Inka Putria
-ag,89,Justira Wirawan
-ag,90,Kana Syifa Fauziyah
-ag,91,Kansa Dwi Nanda
-ag,92,Khasna Qurotul Aini
-ag,93,Lamtota Sary Gunawaty Nababan
-ag,94,Lia Nuraini
-ag,95,Lia Yuliana
-ag,96,Lutfiah Kurnia Silah
-ag,97,Lutfiah Mursimah
-ag,98,Lutvia Nur Aini
-ag,99,Lyan Dwi Aprilia
-ag,100,M Ragil Syam Arasy
-ag,101,M Robi Anggara
-ag,102,Marchsanino Ridlotllah
-ag,103,Maulia Dina
-ag,104,Miftahul Jannah
-ag,105,Milhatur Rustak
-ag,106,Mochamad Bayu Aji Widodo
-ag,107,Mochamad Haikal Alfarisi
-ag,108,Muh Revi Sulistyansyah
-ag,109,Muhamad Bastiar
-ag,110,Muhamad Farhan Rizaldi
-ag,111,Muhamad Zidan
-ag,112,Muhammad Faishal Rahman
-ag,113,Muttaqin Ahmad
-ag,114,Nabilah Ulfah
-ag,115,Nadya Sapitri
-ag,116,Najwa Athifa Rianja
-ag,117,Narisha Dwi Nova
-ag,118,Neisya Niza
-ag,119,Nova Ocharina
-ag,120,Nova Ocharina Girsang
-ag,121,Novi Pratama Sari
-ag,122,Nur Ihda Qistiya
-ag,123,Nur Jihan Fauziah
-ag,124,Nurlela Sari
-ag,125,Nurul Djahroh Utami
-ag,126,Nurul Latiffah
-ag,127,Olivia Anele
-ag,128,Patmala Sari
-ag,129,Pita Roma Rumiris Situmorang
-ag,130,Prayoga Pramusti Setiawan
-ag,131,Putri Wulan Sari
-ag,132,Rafiq Aufa Shodiq
-ag,133,Rahma Hendriyani
-ag,134,Rakyan Dwi Ratna Pertiwi
-ag,135,Randi
-ag,136,Rania Alhady
-ag,137,Reva Amelia
-ag,138,Revalia
-ag,139,Rifah Indrati
-ag,140,Rima Dhiniyah
-ag,141,Rinaldo Maharditama
-ag,142,Rinka Sari
-ag,143,Risty Wahyudi
-ag,144,Rizki Ramdan Pradana
-ag,145,Rizky Prianda
-ag,146,Rizky Priya Pratama
-ag,147,Rizky Rahmadi Septian Wicaksono
-ag,148,Rofiqoh Istikomah
-ag,149,Safitri
-ag,150,Salma Aulia Hanifah
-ag,151,Saskia Nabilah
-ag,152,Sebastian Reira
-ag,153,Sebastian Reira Kustedi
-ag,154,Sefty Artamevia
-ag,155,Shafiah Taqiyya
-ag,156,Shiftlead
-ag,157,Shiha fadlillah
-ag,158,Siti Hapsah Saidah
-ag,159,Sri Astuti Wulandari
-ag,160,Sri Trisnawati Djayusman
-ag,161,Suhelvani Febriyanti
-ag,162,Suherna
-ag,163,Syifa Fauziah
-ag,164,Syukra Rahima Suhada
-ag,165,Syukur Rahmat Eli Hia
-ag,166,Thalia Sabatin Genoveva
-ag,167,Theresia Novalina Siburian
-ag,168,Tio Intan Meilani Butar-Butar
-ag,169,Wahyu Febby Setiawan
-ag,170,Wardah Aziizah
-ag,171,Wira Candra Dinanta
-ag,172,Yashiva Sandwinaty
-ag,173,Yogi Andrean Pratama
-ag,174,Yosia Magdalena
-ag,175,Zahraini Setiawati
-ag,176,lham Mahdani
-ag,177,system
-sr,0,Amaze
-sr,1,Manual Tracker
-sr,2,Ticketing
+ag,53,Dinda Ratnasari
+ag,54,Ditya Dara Agustin
+ag,55,Elena Rahmawati
+ag,56,Endang Ana Winarsih
+ag,57,Erika Fakhira Rismansyah
+ag,58,Eva Lestari Dolok Saribu
+ag,59,Fachri Fazrinsyah
+ag,60,Fadhilah Akbar
+ag,61,Fadhillah Diah Hidayah
+ag,62,Faisal Akbar
+ag,63,Faqih Ilhamsyah
+ag,64,Fauzan Athalah
+ag,65,Febrian Abraham Kaluku
+ag,66,Fikri Zailani
+ag,67,Fillah Laili Rahmah
+ag,68,Fiska Dwi Ayu Larasati
+ag,69,Fitri Novitasari
+ag,70,Garda Jayeng Brana
+ag,71,Ghiska Maharani
+ag,72,Hady Hermanto
+ag,73,Hafidh Maulana Gustiansyach
+ag,74,Hani Auliya Rahmah
+ag,75,Harry Setiadi
+ag,76,Haryo Gandrung Marhendra
+ag,77,Heksa Tri Leksono
+ag,78,Hendry Apriyansyah
+ag,79,Herbert Perangin Angin
+ag,80,Ibadurrahman Robbani
+ag,81,Ica Pratiwi Amran
+ag,82,Ikhwan Mulyadi
+ag,83,Ilham Mahdani
+ag,84,Indah Dwi Inayah
+ag,85,Ira Prabandari
+ag,86,Irdy Aridh Azzahri
+ag,87,Islahuddin Akbar
+ag,88,Jazka
+ag,89,Junia Inka Putria
+ag,90,Justira Wirawan
+ag,91,Kana Syifa Fauziyah
+ag,92,Kansa Dwi Nanda
+ag,93,Khasna Qurotul Aini
+ag,94,Khoiriyah Hidayat
+ag,95,Lamtota Sary Gunawaty Nababan
+ag,96,Lia Nuraini
+ag,97,Lia Yuliana
+ag,98,Lutfiah Kurnia Silah
+ag,99,Lutfiah Mursimah
+ag,100,Lutvia Nur Aini
+ag,101,Lyan Dwi Aprilia
+ag,102,M Ragil Syam Arasy
+ag,103,M Robi Anggara
+ag,104,Marchsanino Ridlotllah
+ag,105,Maulia Dina
+ag,106,Meilani Magdalena
+ag,107,Miftahul Jannah
+ag,108,Milhatur Rustak
+ag,109,Mochamad Bayu Aji Widodo
+ag,110,Mochamad Haikal Alfarisi
+ag,111,Muh Revi Sulistyansyah
+ag,112,Muhamad Bastiar
+ag,113,Muhamad Farhan Rizaldi
+ag,114,Muhamad Zidan
+ag,115,Muhammad Faishal Rahman
+ag,116,Muttaqin Ahmad
+ag,117,Nabilah Ulfah
+ag,118,Nadya Sapitri
+ag,119,Najwa Athifa Rianja
+ag,120,Narisha Dwi Nova
+ag,121,Neisya Niza
+ag,122,Nova Ocharina
+ag,123,Nova Ocharina Girsang
+ag,124,Novi Pratama Sari
+ag,125,Nur Ihda Qistiya
+ag,126,Nur Jihan Fauziah
+ag,127,Nurlela Sari
+ag,128,Nurul Djahroh Utami
+ag,129,Nurul Latiffah
+ag,130,Olivia Anele
+ag,131,Patmala Sari
+ag,132,Pita Roma Rumiris Situmorang
+ag,133,Prayoga Aditya Rukmana
+ag,134,Prayoga Pramusti Setiawan
+ag,135,Putri Wulan Sari
+ag,136,Rafiq Aufa Shodiq
+ag,137,Rahma Hendriyani
+ag,138,Rakyan Dwi Ratna Pertiwi
+ag,139,Randi
+ag,140,Rania Alhady
+ag,141,Reva Amelia
+ag,142,Revalia
+ag,143,Rifah Indrati
+ag,144,Rima Dhiniyah
+ag,145,Rinaldo Maharditama
+ag,146,Rinka Sari
+ag,147,Risty Wahyudi
+ag,148,Rizki Ramdan Pradana
+ag,149,Rizky Prianda
+ag,150,Rizky Priya Pratama
+ag,151,Rizky Rahmadi Septian Wicaksono
+ag,152,Rofiqoh Istikomah
+ag,153,Rosdina Agustin
+ag,154,Safitri
+ag,155,Salma Aulia Hanifah
+ag,156,Saskia Nabilah
+ag,157,Sebastian Reira
+ag,158,Sebastian Reira Kustedi
+ag,159,Sefty Artamevia
+ag,160,Shafiah Taqiyya
+ag,161,Shiftlead
+ag,162,Shiha fadlillah
+ag,163,Siti Hapsah Saidah
+ag,164,Sri Astuti Wulandari
+ag,165,Sri Trisnawati Djayusman
+ag,166,Suhelvani Febriyanti
+ag,167,Suherna
+ag,168,Syifa Fauziah
+ag,169,Syukra Rahima Suhada
+ag,170,Syukur Rahmat Eli Hia
+ag,171,Thalia Sabatin Genoveva
+ag,172,Theresia Novalina Siburian
+ag,173,Tio Intan Meilani Butar-Butar
+ag,174,Wahyu Febby Setiawan
+ag,175,Wardah Aziizah
+ag,176,Wira Candra Dinanta
+ag,177,Yashiva Sandwinaty
+ag,178,Yogi Andrean Pratama
+ag,179,Yosia Magdalena
+ag,180,Zahraini Setiawati
+ag,181,lham Mahdani
+ag,182,system
+sr,0,#N/A
+sr,1,Amaze
+sr,2,Manual Tracker
+sr,3,Ticketing
