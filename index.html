@@ -389,6 +389,7 @@ body{padding:24px;font-family:var(--font-anthropic-sans)}
   <p class="note">Klik nama channel untuk melihat Topic Name sebagai sub reason-nya.</p>
   <div class="tools">
     <input id="q" type="search" placeholder="Cari channel atau topic" aria-label="Cari channel atau topic">
+    <button type="button" class="btn" id="ct-csv">Unduh CSV</button>
     <span class="note" id="t-note"></span>
   </div>
   <div class="tw"><table id="tbl"></table></div>
@@ -498963,7 +498964,7 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
     const to = st.to ? Date.parse(st.to) : Infinity;
     const bks = allBuckets(g).filter((b) => b.end >= from && b.start <= to && (st.periods.size === 0 || st.periods.has(b.key)));
     const idx = new Map(bks.map((b, i) => [b.key, i]));
-    const out = bks.map((b) => ({ label: b.label + ' · ' + b.sub, v: new Map(), total: 0 }));
+    const out = bks.map((b) => ({ label: b.sub ? b.label + ' · ' + b.sub : b.label, v: new Map(), total: 0 }));
     const seen = new Set();
     for (const r of rows) {
       if (r.t < from || r.t > to) continue;
@@ -498979,10 +498980,15 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
   }
 
   function downloadSrcCsv(names, out, name) {
-    const q = (x) => '"' + String(x).replace(/"/g, '""') + '"';
-    const lines = [['Periode'].concat(names, ['Total']).map(q).join(',')]
-      .concat(out.map((o) => [o.label].concat(names.map((n) => o.v.get(n) || 0), [o.total]).map(q).join(',')));
-    const blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+    // ';' sebagai pemisah supaya Excel (locale Indonesia) langsung memisah kolom; angka tanpa pemisah ribuan
+    const txt = (x) => (/[;"\n]/.test(String(x)) ? '"' + String(x).replace(/"/g, '""') + '"' : String(x));
+    const line = (arr) => arr.map(txt).join(';');
+    const colTot = names.map((n) => out.reduce((a, o) => a + (o.v.get(n) || 0), 0));
+    const grand = out.reduce((a, o) => a + o.total, 0);
+    const lines = [line([name === 'month' ? 'Bulan' : 'Minggu'].concat(names, ['Total']))]
+      .concat(out.map((o) => line([o.label].concat(names.map((n) => o.v.get(n) || 0), [o.total]))))
+      .concat([line(['Total'].concat(colTot, [grand]))]);
+    const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = 'total_kasus_source_per_' + name + '.csv';
@@ -499097,6 +499103,44 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
     }).join('') + '<td class="tot">' + fmt(total) + '</td>';
   }
 
+  // Export: semua channel dan topic (tidak tergantung pencarian / channel yang sedang dibuka)
+  function downloadChannelCsv(R) {
+    const txt = (x) => (/[;"\n]/.test(String(x)) ? '"' + String(x).replace(/"/g, '""') + '"' : String(x));
+    const line = (arr) => arr.map(txt).join(';');
+    const chg = (v, p) => {
+      if (p === undefined || p === null) return '';
+      if (v === 0 && p === 0) return '';
+      if (p === 0) return 'baru';
+      return String(Math.round((v - p) / p * 100));
+    };
+    const pLabel = (b) => (b.sub ? b.label + ' · ' + b.sub : b.label);
+    const head = ['Level', 'Channel', 'Topic', 'Source'];
+    R.bks.forEach((b) => { head.push(pLabel(b) + ' (kasus)', pLabel(b) + ' (% vs sebelumnya)'); });
+    head.push('Total');
+    const out = [line(head)];
+    const addRow = (level, ch, tp, srcSet, cells, total, prevOf) => {
+      const r = [level, ch, tp, srcTxt(srcSet)];
+      cells.forEach((v, i) => { r.push(v); r.push(chg(v, prevOf(i))); });
+      r.push(total);
+      out.push(line(r));
+    };
+    for (const c of R.list) {
+      addRow('Channel', c.name, '', c.srs, c.cells, c.total, (i) => prevCh(R.prevKeys[i], c.name));
+      const tps = [...c.tps.values()].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+      for (const t of tps) addRow('Topic', c.name, t.name, t.srs, t.cells, t.total, (i) => prevTp(R.prevKeys[i], c.name, t.name));
+    }
+    const tot = ['Total', '', '', ''];
+    R.bks.forEach((_, i) => { const v = R.list.reduce((a, c) => a + c.cells[i], 0); tot.push(v, ''); });
+    tot.push(R.total);
+    out.push(line(tot));
+    const blob = new Blob(['\ufeff' + out.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'channel_topic_per_' + (st.g === 'week' ? 'minggu' : 'bulan') + '.csv';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
   function drawTable(R) {
     const tbl = $('#tbl');
     const head = '<thead><tr><th class="l">Channel / Topic</th><th class="l">Source</th>' +
@@ -499127,6 +499171,7 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
       '<td class="tot">' + fmt(R.total) + '</td></tr></tfoot>';
     tbl.innerHTML = head + body + foot;
     $('#t-note').textContent = shown + ' channel tampil';
+    $('#ct-csv').onclick = () => downloadChannelCsv(R);
   }
 
   function drawKpis(R) {
