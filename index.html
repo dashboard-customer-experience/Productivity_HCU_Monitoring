@@ -296,7 +296,7 @@ body{padding:24px;font-family:var(--font-anthropic-sans)}
   <ul style="margin:4px 0 0;padding-left:18px;line-height:1.6">
     <li>Satu baris per invoice dengan jumlah ticket, Approved, Rejected, dan status ringkas, misalnya "3 kali: 1 Approved, 2 Rejected".</li>
     <li>Setiap ticket di dalam invoice ditampilkan dengan tanggal, agent (AK), request (K), dan reason (AG).</li>
-    <li>Filter Request driver (K) menghitung ulang invoice berulang hanya dari ticket dengan request itu. Layar menampilkan maksimal 300 invoice. Tombol Unduh CSV memuat daftar lengkap sesuai filter.</li>
+    <li>Filter Request driver (K) menghitung ulang invoice berulang hanya dari ticket dengan request itu. Layar menampilkan maksimal 300 invoice. Tombol Unduh CSV memuat daftar lengkap sesuai filter, dengan kolom yang sama seperti tabel (pemisah titik koma; detail ticket satu baris per ticket di dalam satu sel).</li>
   </ul>
 </section>
 
@@ -499081,11 +499081,13 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
   $('#ta-slf').addEventListener('change', (e) => { slSel = e.target.value; render(); });
 
   $('#ta-dl').addEventListener('click', () => {
+    // kolom dan isi sama dengan tabel "Invoice yang dibuat lebih dari 1 kali" (daftar lengkap, tanpa batas 300)
     const CF = calc(inP, cmpSel, slSel);
-    const lines = [['Order ID', 'Lokasi (J)', 'Jumlah ticket', 'Approved', 'Rejected', 'Lainnya', 'Status', 'Detail ticket (status tanggal agent AK request K reason AG)'].map(csvCell).join(',')];
-    CF.reps.sort(byCount).forEach((g) => {
-      lines.push([g.order, g.loc, g.n, g.a, g.r, g.o, statusTxt(g),
-        g.items.map((x) => stTxt(x.st) + ' ' + x.date + ' [' + x.agent + ' / SL: ' + x.sl + '] [' + x.cmp + '] ' + x.reason).join(' | ')].map(csvCell).join(','));
+    const SEP = ';';
+    const lines = [['#', 'Invoice (Order ID)', 'Lokasi (J)', '# Ticket', '# Approved', '# Rejected', 'Status', 'Ticket: agent (AK) · request (K) · reason (AG)'].map(csvCell).join(SEP)];
+    CF.reps.sort(byCount).forEach((g, i) => {
+      const detail = g.items.map((x) => stTxt(x.st) + ' · ' + fD(x.date) + ' · Agent: ' + x.agent + ' (SL: ' + x.sl + ') · Request: ' + x.cmp + ' · ' + x.reason).join('\n');
+      lines.push([i + 1, g.order, g.loc, g.n, g.a, g.r, statusTxt(g), detail].map(csvCell).join(SEP));
     });
     const blob = new Blob(['﻿' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
