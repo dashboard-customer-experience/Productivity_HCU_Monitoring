@@ -499111,22 +499111,16 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
       if (p === undefined || p === null) return '';
       if (v === 0 && p === 0) return '';
       if (p === 0) return 'baru';
-      return String(Math.round((v - p) / p * 100));
+      return String(Math.round((v - p) / p * 100)) + '%';
     };
     const pLabel = (b) => (b.sub ? b.label + ' · ' + b.sub : b.label);
-    // Satu kolom per periode: "jumlah (% vs sebelumnya)", contoh "13876 (971%)".
-    const cell = (v, p) => {
-      const c = chg(v, p);
-      if (c === '') return String(v);
-      return c === 'baru' ? v + ' (baru)' : v + ' (' + c + '%)';
-    };
     const head = ['Channel', 'Topic', 'Source'];
-    R.bks.forEach((b) => { head.push(pLabel(b)); });
+    R.bks.forEach((b) => { head.push(pLabel(b) + ' (#activity)', pLabel(b) + ' (% vs sebelumnya)'); });
     head.push('Total');
     const out = [line(head)];
     const addRow = (ch, tp, srcSet, cells, total, prevOf) => {
       const r = [ch, tp, srcTxt(srcSet)];
-      cells.forEach((v, i) => r.push(cell(v, prevOf(i))));
+      cells.forEach((v, i) => { r.push(v); r.push(chg(v, prevOf(i))); });
       r.push(total);
       out.push(line(r));
     };
@@ -499136,7 +499130,7 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
       for (const t of tps) addRow(c.name, t.name, t.srs, t.cells, t.total, (i) => prevTp(R.prevKeys[i], c.name, t.name));
     }
     const tot = ['Total', '', ''];
-    R.bks.forEach((_, i) => { tot.push(R.list.reduce((a, c) => a + c.cells[i], 0)); });
+    R.bks.forEach((_, i) => { tot.push(R.list.reduce((a, c) => a + c.cells[i], 0), ''); });
     tot.push(R.total);
     out.push(line(tot));
     const blob = new Blob(['\ufeff' + out.join('\r\n')], { type: 'text/csv;charset=utf-8' });
