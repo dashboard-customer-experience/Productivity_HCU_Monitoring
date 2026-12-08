@@ -499114,23 +499114,29 @@ Sri Astuti Wulandari,Shiha Fadlillah,Junior
       return String(Math.round((v - p) / p * 100));
     };
     const pLabel = (b) => (b.sub ? b.label + ' · ' + b.sub : b.label);
-    const head = ['Level', 'Channel', 'Topic', 'Source'];
-    R.bks.forEach((b) => { head.push(pLabel(b) + ' (kasus)', pLabel(b) + ' (% vs sebelumnya)'); });
+    // Satu kolom per periode: "jumlah (% vs sebelumnya)", contoh "13876 (971%)".
+    const cell = (v, p) => {
+      const c = chg(v, p);
+      if (c === '') return String(v);
+      return c === 'baru' ? v + ' (baru)' : v + ' (' + c + '%)';
+    };
+    const head = ['Channel', 'Topic', 'Source'];
+    R.bks.forEach((b) => { head.push(pLabel(b)); });
     head.push('Total');
     const out = [line(head)];
-    const addRow = (level, ch, tp, srcSet, cells, total, prevOf) => {
-      const r = [level, ch, tp, srcTxt(srcSet)];
-      cells.forEach((v, i) => { r.push(v); r.push(chg(v, prevOf(i))); });
+    const addRow = (ch, tp, srcSet, cells, total, prevOf) => {
+      const r = [ch, tp, srcTxt(srcSet)];
+      cells.forEach((v, i) => r.push(cell(v, prevOf(i))));
       r.push(total);
       out.push(line(r));
     };
     for (const c of R.list) {
-      addRow('Channel', c.name, '', c.srs, c.cells, c.total, (i) => prevCh(R.prevKeys[i], c.name));
+      addRow(c.name, '', c.srs, c.cells, c.total, (i) => prevCh(R.prevKeys[i], c.name));
       const tps = [...c.tps.values()].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-      for (const t of tps) addRow('Topic', c.name, t.name, t.srs, t.cells, t.total, (i) => prevTp(R.prevKeys[i], c.name, t.name));
+      for (const t of tps) addRow(c.name, t.name, t.srs, t.cells, t.total, (i) => prevTp(R.prevKeys[i], c.name, t.name));
     }
-    const tot = ['Total', '', '', ''];
-    R.bks.forEach((_, i) => { const v = R.list.reduce((a, c) => a + c.cells[i], 0); tot.push(v, ''); });
+    const tot = ['Total', '', ''];
+    R.bks.forEach((_, i) => { tot.push(R.list.reduce((a, c) => a + c.cells[i], 0)); });
     tot.push(R.total);
     out.push(line(tot));
     const blob = new Blob(['\ufeff' + out.join('\r\n')], { type: 'text/csv;charset=utf-8' });
